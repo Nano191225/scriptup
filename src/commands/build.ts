@@ -175,7 +175,7 @@ async function buildLocalPackageDist(): Promise<void> {
         unbundle: false,
         deps: {
             // alwaysBundle: "**/*",
-            // neverBundle: /^@minecraft\/(?!math(?:\/|$)|vanilla-data(?:\/|$))/,
+            neverBundle: /^@minecraft\/(?!math(?:\/|$)|vanilla-data(?:\/|$))/,
             // neverBundle: "**/*",
             // onlyBundle: false,
         },

@@ -9,8 +9,10 @@
         "skipLibCheck": true,
         "forceConsistentCasingInFileNames": true,
         "declaration": true,
-        "sourceMap": true
+        "sourceMap": true,
+        "types": ["@types/node"],
+        "noEmit": true
     },
     "include": ["src/**/*"],
-    "exclude": ["node_modules", "dist", "archive"]
+    "exclude": ["node_modules", "dist", "archive"],
 }

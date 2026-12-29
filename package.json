@@ -1,6 +1,6 @@
 {
     "name": "@nano191225/scriptup",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "description": "ScriptAPI version updater for Minecraft Bedrock",
     "license": "MIT",
     "author": "Nano191225",
@@ -27,7 +27,7 @@
     "scripts": {
         "build": "tsdown",
         "dev": "tsdown --watch",
-        "tmp": "cd C:\\Users\\Nano\\AppData\\Roaming\\Minecraft Bedrock\\Users\\Shared\\games\\com.mojang\\development_behavior_packs\\Commander-API && node C:\\Users\\Nano\\Documents\\Rust\\scriptup\\dist\\index.js build"
+        "tmp": "cd C:\\Users\\Nano\\AppData\\Roaming\\Minecraft Bedrock\\Users\\Shared\\games\\com.mojang\\development_behavior_packs\\ScriptBoxMC && node C:\\Users\\Nano\\Documents\\Rust\\scriptup\\dist\\index.js build --release"
     },
     "engines": {
         "node": ">=18.0.0"
