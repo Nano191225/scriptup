@@ -1,6 +1,6 @@
 {
     "name": "@nano191225/scriptup",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "description": "ScriptAPI version updater for Minecraft Bedrock",
     "license": "MIT",
     "author": "Nano191225",
@@ -38,15 +38,15 @@
         "registry": "https://registry.npmjs.org"
     },
     "dependencies": {
-        "@antfu/ni": "^29.0.0",
-        "@inquirer/prompts": "^8.3.2",
-        "chalk": "^5.4.1",
-        "commander": "^13.1.0",
-        "ora": "^8.2.0",
-        "tsdown": "^0.21.2"
+        "@antfu/ni": "^30.7.0",
+        "@inquirer/prompts": "^10.0.3",
+        "chalk": "^6.0.1",
+        "commander": "^15.1.0",
+        "ora": "^10.0.0",
+        "tsdown": "^0.23.13"
     },
     "devDependencies": {
-        "@types/node": "^22.13.0",
-        "typescript": "^5.7.0"
+        "@types/node": "^26.6.12",
+        "typescript": "^7.1.2"
     }
 }
